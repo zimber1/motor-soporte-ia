@@ -351,12 +351,3 @@ Esta sección reúne las evidencias técnicas disponibles en el historial del re
 ## Conclusión
 
 Traditional ofrece clasificación determinista y local; Generative puede interpretar mensajes variados, pero depende de Groq; Machine Learning realiza inferencia local mediante el servicio Python, aunque su rendimiento actual es bajo y se basa en datos sintéticos. La evaluación comparativa de once casos solo cubre los dos primeros motores. Ningún resultado sustituye la revisión humana de incidentes SECURITY.
-## Participación de Claudia Espíndola López — Integración de Machine Learning
-
-Trabajo en la incorporación y validación del motor de clasificación mediante Machine Learning:
-
-- Preparación y validación de un conjunto de 200 registros sintéticos, equilibrado en cuatro categorías.
-- Implementación del flujo de entrenamiento con TF-IDF y Logistic Regression mediante scikit-learn.
-- Evaluación con Accuracy, Precision, Recall, F1-score, reporte de clasificación y matriz de confusión.
-- Exposición del modelo mediante un servicio FastAPI y conexión con la API NestJS.
-- Verificación de predicciones y del contrato de respuesta del motor.
